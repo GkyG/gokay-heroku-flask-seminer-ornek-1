@@ -1,0 +1,1 @@
+# gokay-heroku-flask-seminer-ornek-1
